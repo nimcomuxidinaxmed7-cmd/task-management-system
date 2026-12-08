@@ -1,4 +1,3 @@
-# Import functions from task_manager.task_utils package
 from task_manager.task_utils import (
     add_task,
     mark_task_as_complete,
@@ -7,7 +6,6 @@ from task_manager.task_utils import (
     tasks
 )
 
-# Define the main function
 def main():
     while True:
         print("\nTask Management System")
@@ -23,7 +21,6 @@ def main():
             title = input("Enter task title: ")
             description = input("Enter task description: ")
             due_date = input("Enter due date (YYYY-MM-DD): ")
-
             add_task(title, description, due_date)
 
         elif choice == "2":
